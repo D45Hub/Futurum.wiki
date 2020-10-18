@@ -76,7 +76,7 @@ Code Base:
 Android with Java and XML
 
 IDE:
--IntelliJ and Android Studio
+-Android Studio (Based on IntelliJ)
 -Eclipse
 
 Project Management:
@@ -151,7 +151,7 @@ The application will have a high test coverage and all important functionalities
 Generally the first released version will be the final version created in the course. Updates after this may follow but aren't mandatory.
 
 ### 3.6 Design Constraints
-Futurum will be developed with Java, XML and the Android framework. Therefore the final result will be a native Android app which will only be runnable on Android platforms. Our design-wise our main goal is to create the game with the simplest/minimalistic layout possible.
+Futurum will be developed with Java, XML and the Android framework. Therefore the final result will be an exclusive Android app which will only be runnable on Android platforms. Our design-wise our main goal is to create the game with the simplest/minimalistic layout possible.
 During development Git/Github will be used for version control, Android Studio as the development environment and Jetbrains YouTrack for project management.
 
 The supported Platforms will be:
