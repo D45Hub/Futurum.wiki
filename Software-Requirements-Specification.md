@@ -76,17 +76,17 @@ Code Base:
 Android with Java and XML
 
 IDE:
--Android Studio (Based on IntelliJ)
--Eclipse
+- Android Studio (Based on IntelliJ)
+- Eclipse
 
 Project Management:
--YouTrack
--GitHub
--Discord
+- YouTrack
+- GitHub
+- Discord
 
 Testing:
--JUnit
--Android JUnit
+- JUnit
+- Android JUnit
 
 ### 2.4 User Characteristics
 Our general target audience is a little bit limited since in the genre of idle games the vision is to be more in-depth than more popular entries in this genre like "Cookie Clicker". While our game is not really restricted by the gameplay itself, since it should be well suited for players of all ages it is rather restricted by it's complexity of the resources and resource management. This is why the main target user is more well versed inside this genre of game.
