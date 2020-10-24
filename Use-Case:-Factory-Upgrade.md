@@ -12,7 +12,7 @@ Every resource has the possibility to create so called "factories". These factor
 - The user gets notified if the upgrade was successful or not.
 
 ### 2.1.1 Activity Diagram
-![Diagram](https://drive.google.com/uc?export=view&id=1tERbCgX-Vap1Z6W9rVszEaEjIyRelgUK)
+![Diagram](https://drive.google.com/uc?export=view&id=1aRCp4v4gwifLsZpe_Y7ttrO-UhhJ-tJ1)
 
 ### 2.1.2 Mock-up
 
