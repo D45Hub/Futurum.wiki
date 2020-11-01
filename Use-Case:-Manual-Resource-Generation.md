@@ -22,6 +22,28 @@ When the user taps on the screen some animations corresponding the production of
 
 ![Production](https://drive.google.com/uc?export=view&id=1THXRpmKoeaTvWPJYMfF7IOtagEZmJ8iP)
 
+### 2.1.3 Narrative
+
+The newest state of this feature file can be found [here](https://github.com/D45Hub/Futurum/blob/features/app/src/androidTest/java/com/futurumgame/features/assets/manualResourceGenerationFeature.feature) but this will be the basic narrative behind this use case.
+
+```gherkin
+Feature: Use Case Factory Upgrade
+    As a USER
+    I want generate more resources manually.
+
+    Scenario: Generate Resources manually.
+        When the USER taps on the screen.
+        Then calculate the generated amount of resources
+        And add the amount of resources to USER
+        And play background animation
+        And update the label witht the amount of resources
+    
+    Scenario: No actions are executed.
+        When the USER doesn't tap on the screen.
+        Then update the total amount of resources with the automatically generated resources each tick.
+
+```
+
 ## 2.2 Alternative Flows
 (n/a)
 
