@@ -21,7 +21,26 @@ Every resource has the possibility to create so called "factories". These factor
 ![Finished Mockup](https://drive.google.com/uc?export=view&id=1YDw0XqeORzOqMu2OZdMO45vJWM-AkAHH)
 
 ### 2.1.3 Narrative
-(n/a)
+
+The newest state of this feature file can be found [here](https://github.com/D45Hub/Futurum/blob/features/app/src/androidTest/java/com/futurumgame/features/assets/upgradeFeature.feature) but this will be the basic narrative behind this use case.
+
+```gherkin
+Feature: Use Case Factory Upgrade
+    As a USER
+    I want to upgrade to upgrade the resource factories.
+
+  Scenario: Upgrade Success
+    Given the USER has enough resource
+    When the USER presses the Upgrade button
+    Then the amount of resources of USER are subtracted
+    And the USER get notified that the upgrade was successful.
+
+  Scenario: Upgrade Failed
+    Given the USER has not enough resources
+    When the USER presses the Upgrade button
+    Then the USER gets notified that the upgrade failed.
+
+```
 
 ## 2.2 Alternative Flows
 (n/a)
