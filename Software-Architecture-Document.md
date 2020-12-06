@@ -64,7 +64,7 @@ The only architectural decisions we have to face are the ones about our game log
 
 ## 4. Use-Case View
 This is our Use-Case-Diagram, which shows all different planned UC.
-![UCD](https://drive.google.com/file/d/1WofilJ15BfwmoGATAJ9Ep5YFLuaMzWTS/view?usp=sharing)
+![image](https://drive.google.com/uc?export=view&id=1WofilJ15BfwmoGATAJ9Ep5YFLuaMzWTS)
 
 ## 5. Logical View
 
