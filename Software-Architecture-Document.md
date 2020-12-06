@@ -55,7 +55,7 @@ as the logical, deployment and implementation views.
 The architecture of the application is divided in the categories of "Model", "View" and "Controller". 
 The view receives and visualizes the data from the controller. The model consists of the logical objects as well as patterns for its attributes. Lastly the Controller is a central element which controls the whole application.
 The typical Android-MVC-Model is defined like the following diagram:
-![MVC-Diagram](https://drive.google.com/file/d/1AyMm46rLRyw2Xezs9D5cdJUQQkOATwTT/view?usp=sharing)
+![diagram](https://drive.google.com/file/d/1AyMm46rLRyw2Xezs9D5cdJUQQkOATwTT/view?usp=sharing)
 
 ## 3. Architectural Goals and Constraints
 
@@ -71,7 +71,7 @@ This is our Use-Case-Diagram, which shows all different planned UC.
 ### 5.1 Overview
 The logical view for our application follows the MVC architecture as shown in the basic Android MVC diagram.
 
-![MVC-Diagram](https://drive.google.com/file/d/1tHsuIYWzSYk9Aj-xyTnqOAD_AiSewLTH/view?usp=sharing)
+![mvc](https://drive.google.com/file/d/1tHsuIYWzSYk9Aj-xyTnqOAD_AiSewLTH/view?usp=sharing)
 
 ### 5.2 Architecturally Significant Design Packages
 The module com.futurumgame.ui contains all of the different views inside the application.
