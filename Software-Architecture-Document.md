@@ -71,7 +71,7 @@ This is our Use-Case-Diagram, which shows all different planned UC.
 ### 5.1 Overview
 The logical view for our application follows the MVC architecture as shown in the basic Android MVC diagram.
 
-![image](https://drive.google.com/file/d/1tHsuIYWzSYk9Aj-xyTnqOAD_AiSewLTH/view?usp=sharing)
+![MVC Diagram](https://drive.google.com/file/d/1tHsuIYWzSYk9Aj-xyTnqOAD_AiSewLTH/view?usp=sharing)
 
 ### 5.2 Architecturally Significant Design Packages
 The module com.futurumgame.ui contains all of the different views inside the application.
