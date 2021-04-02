@@ -59,7 +59,7 @@ The typical Android-MVC-Model is defined like the following diagram:
 
 ## 3. Architectural Goals and Constraints
 
-As the programming language we are using Java and Android Studio as the programming environment. Because of this fact most aspects important in the architecture are covered by our chosen framework. Because we aren't using any other third-party frameworks we aren't bound to any special constraints except the ones given by the Android framework.
+As the programming language we are using Java and Android Studio as the programming environment. Because of this fact most aspects important in the architecture are covered by our chosen framework. Because we aren't using any other third-party frameworks or databases we aren't bound to any special constraints except the ones given by the Android framework.
 The only architectural decisions we have to face are the ones about our game logic.
 
 ## 4. Use-Case View
