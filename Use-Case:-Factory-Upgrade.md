@@ -56,3 +56,10 @@ As the precondition the user only has to be in the main tree view to select the 
  
 # 6 Extension Points
 (n/a)
+
+# 7 Function Points
+
+![Complexity Adjustment Table](https://drive.google.com/uc?export=view&id=1o9OMDyaPaw1tL3Ls28a1zdDSMhWacayh
+)
+
+![Function Points Factory Upgrade](https://drive.google.com/uc?export=view&id=1pGOQRS_pj-LFrs8NNBFDTAU7BwK1YRsT)
