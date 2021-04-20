@@ -60,3 +60,10 @@ The preconditions for this use case are the following:
  
 # 6 Extension Points
 (n/a)
+
+# 7 Function Points
+
+![Complexity Adjustment Table](https://drive.google.com/uc?export=view&id=1o9OMDyaPaw1tL3Ls28a1zdDSMhWacayh
+)
+
+![Function Points Manual Resource Generation](https://drive.google.com/uc?export=view&id=1vhCKk6XO1t8SVTsf4p4LqIQ37_sbFJ9d)
