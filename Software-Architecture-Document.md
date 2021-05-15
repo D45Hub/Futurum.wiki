@@ -73,6 +73,9 @@ The logical view for our application follows the MVC architecture as shown in th
 
 ![mvc-diagram](http://drive.google.com/uc?export=view&id=1tHsuIYWzSYk9Aj-xyTnqOAD_AiSewLTH) [Image Link](https://drive.google.com/file/d/1tHsuIYWzSYk9Aj-xyTnqOAD_AiSewLTH/view?usp=sharing)
 
+![updated-class-diagram](http://drive.google.com/uc?export=view&id=1TH1s8fCDyRrc8SRnjNCjhNJ6iUK3bv40)
+(Updated Class Diagram with Factory Pattern marked in blue)
+
 ### 5.2 Architecturally Significant Design Packages
 The module com.futurumgame.ui contains all of the different views inside the application.
 Other than that controller/model classes are spread between different packages. Sometimes classes from one packages are also from different MVC categories, which means that no real other specific package can be determined as "significant".
