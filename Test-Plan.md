@@ -251,6 +251,7 @@ The following tools will be employed to support the test process for this Test P
 | Tool Category or Type | Tool Brand Name                              |
 |-----------------------|----------------------------------------------|
 | Repository            | [github.com](http://github.com/)             |
+| Metrics Report Tool   | [Metrics Reloaded](https://plugins.jetbrains.com/plugin/93-metricsreloaded)             |
 
 ## 10. Responsibilities, Staffing, and Training Needs
 
